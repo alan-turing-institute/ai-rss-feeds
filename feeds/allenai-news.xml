@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 16:45:41 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 19:45:09 +0000</lastBuildDate>
     <item>
       <title>Open-sourcing AstaBrief, the fast report-generation model in Asta</title>
       <link>https://allenai.org/blog/astabrief</link>
@@ -67,7 +67,7 @@
     <item>
       <title>One week, four new tools to help researchers study and build AI</title>
       <link>https://allenai.org/blog/beyond-the-model</link>
-      <description>Beyond the model is a series of releases spanning model training, scientific and web research agents, and…</description>
+      <description>Beyond the Model is a series of releases spanning model training, scientific and web research agents, and…</description>
       <guid isPermaLink="true">https://allenai.org/blog/beyond-the-model</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
