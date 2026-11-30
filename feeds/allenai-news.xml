@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 19 Nov 2026 16:45:28 +0000</lastBuildDate>
-    <item>
-      <title>Introducing Olmo-core 3: Open, scalable training infrastructure for large MoEs</title>
-      <link>https://allenai.org/blog/olmocore3</link>
-      <description>Olmo-core 3 introduces a redesigned, fully open training stack for efficiently scaling mixture-of-experts models…</description>
-      <guid isPermaLink="true">https://allenai.org/blog/olmocore3</guid>
-      <pubDate>Sat, 31 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 30 Nov 2026 16:45:41 +0000</lastBuildDate>
     <item>
       <title>Open-sourcing AstaBrief, the fast report-generation model in Asta</title>
       <link>https://allenai.org/blog/astabrief</link>
@@ -69,6 +62,13 @@
       <link>https://allenai.org/blog/theorizer-in-asta</link>
       <description>Theorizer in Asta connects scientific literature to proposed explanations that researchers can examine and test.</description>
       <guid isPermaLink="true">https://allenai.org/blog/theorizer-in-asta</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>One week, four new tools to help researchers study and build AI</title>
+      <link>https://allenai.org/blog/beyond-the-model</link>
+      <description>Beyond the model is a series of releases spanning model training, scientific and web research agents, and…</description>
+      <guid isPermaLink="true">https://allenai.org/blog/beyond-the-model</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
