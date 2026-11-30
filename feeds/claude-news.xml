@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 16:45:41 +0000</lastBuildDate>
-    <item>
-      <title>How the Claude Code team thinks about verification</title>
-      <link>https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/</link>
-      <description>How end-to-end, property and differential tests let coding agents verify their work with evidence, and what the Claude Code team does to keep its verifiers honest.</description>
-      <guid isPermaLink="true">https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 30 Nov 2026 22:45:26 +0000</lastBuildDate>
     <item>
       <title>Using a "chaos loop" to harden the Claude Docs launch: 60 server errors across billions of requests</title>
       <link>https://claude.dev/blog/chaos-loop-claude-docs-launch/</link>
@@ -80,6 +73,13 @@
       <link>https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud</link>
       <description>Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).</description>
       <guid isPermaLink="true">https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude projects are now in beta on Team and Enterprise plans</title>
+      <link>https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise</link>
+      <description>Start one conversation, and Claude runs the work in parallel threads.</description>
+      <guid isPermaLink="true">https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
