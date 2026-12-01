@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 16:47:48 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 19:46:11 +0000</lastBuildDate>
     <item>
       <title>Open sourcing our testing framework Inspect</title>
       <link>https://www.aisi.gov.uk/blog/open-sourcing-our-testing-framework-inspect</link>
@@ -692,8 +692,9 @@
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Letter to Prime Minister Andy Burnham from AI Security Institute: 29 November 2026</title>
+      <title>Letter to Prime Minister Andy Burnham from AI Security Institute</title>
       <link>https://www.aisi.gov.uk/blog/letter-to-prime-minister-andy-burnham-from-ai-security-institute-29-november-2026</link>
+      <description>A letter to Prime Minister Andy Burnham from AISI's Directors, Henry de Zoete and Nate Burnikell.</description>
       <guid isPermaLink="true">https://www.aisi.gov.uk/blog/letter-to-prime-minister-andy-burnham-from-ai-security-institute-29-november-2026</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
