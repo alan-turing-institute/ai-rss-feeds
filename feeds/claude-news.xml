@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 22:45:26 +0000</lastBuildDate>
-    <item>
-      <title>Using a "chaos loop" to harden the Claude Docs launch: 60 server errors across billions of requests</title>
-      <link>https://claude.dev/blog/chaos-loop-claude-docs-launch/</link>
-      <description>How Claude spent two weeks load testing a staging cluster, breaking the Claude Docs service on purpose and fixing what fell over before launch, and what made the service legible enough for Claude to close the loop.</description>
-      <guid isPermaLink="true">https://claude.dev/blog/chaos-loop-claude-docs-launch/</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 02 Dec 2026 13:47:37 +0000</lastBuildDate>
     <item>
       <title>Linked billing on the Claude Platform</title>
       <link>https://claude.com/resources/articles/linked-billing-on-claude-platform</link>
@@ -81,6 +74,13 @@
       <description>Start one conversation, and Claude runs the work in parallel threads.</description>
       <guid isPermaLink="true">https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Managed Agents for Amazon Bedrock is now available in public preview</title>
+      <link>https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock</link>
+      <description>Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock.</description>
+      <guid isPermaLink="true">https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
