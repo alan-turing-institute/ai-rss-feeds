@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 22:45:27 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 19:45:58 +0000</lastBuildDate>
     <item>
       <title>Building effective agents</title>
       <link>https://www.anthropic.com/research/building-effective-agents</link>
@@ -73,12 +73,6 @@
       <link>https://www.anthropic.com/research/measuring-agent-autonomy</link>
       <guid isPermaLink="true">https://www.anthropic.com/research/measuring-agent-autonomy</guid>
       <pubDate>Wed, 18 Feb 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Labor market impacts of AI: A new measure and early evidence</title>
-      <link>https://www.anthropic.com/research/labor-market-impacts</link>
-      <guid isPermaLink="true">https://www.anthropic.com/research/labor-market-impacts</guid>
-      <pubDate>Thu, 05 Mar 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Long-running Claude for scientific computing</title>
@@ -153,22 +147,10 @@
       <pubDate>Tue, 16 Jun 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Economic Index</title>
-      <link>https://www.anthropic.com/research/</link>
-      <guid isPermaLink="true">https://www.anthropic.com/research/</guid>
-      <pubDate>Fri, 26 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Learning more about Claude's mathematical capabilities</title>
       <link>https://www.anthropic.com/research/riemann-zeta</link>
       <guid isPermaLink="true">https://www.anthropic.com/research/riemann-zeta</guid>
       <pubDate>Mon, 10 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Reviewing the evidence on worker retraining programs</title>
-      <link>https://www.anthropic.com/research/reviewing-the-evidence-on-worker-retraining-programs</link>
-      <guid isPermaLink="true">https://www.anthropic.com/research/reviewing-the-evidence-on-worker-retraining-programs</guid>
-      <pubDate>Wed, 12 Aug 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Formalizing Fermat's Last Theorem</title>
@@ -193,13 +175,6 @@
       <link>https://www.anthropic.com/research/yes-claude-can-do-nine-loops</link>
       <guid isPermaLink="true">https://www.anthropic.com/research/yes-claude-can-do-nine-loops</guid>
       <pubDate>Fri, 25 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>What work can robots do?</title>
-      <link>https://www.anthropic.com/research/what-work-can-robots-do</link>
-      <description>We built an index of how well today’s robots can perform US job tasks. Robots can already do three-quarters of physical tasks, mostly in limited settings, but are cost-competitive for just 0.3% of them.</description>
-      <guid isPermaLink="true">https://www.anthropic.com/research/what-work-can-robots-do</guid>
-      <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Claude-shaped science</title>
@@ -385,6 +360,13 @@
       <link>https://www.anthropic.com/research/server-firmware-vulnerability</link>
       <guid isPermaLink="true">https://www.anthropic.com/research/server-firmware-vulnerability</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Wellbeing and AI use: A study of 2,000 Claude users</title>
+      <link>https://www.anthropic.com/research/wellbeing-ai-use</link>
+      <description>We studied how about 2,000 Claude users’ wellbeing relates to their AI use. How they approached AI tended to be more closely linked to wellbeing than how much they used Claude.</description>
+      <guid isPermaLink="true">https://www.anthropic.com/research/wellbeing-ai-use</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
