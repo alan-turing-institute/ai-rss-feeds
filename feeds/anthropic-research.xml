@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 19:45:58 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 22:46:06 +0000</lastBuildDate>
     <item>
       <title>Building effective agents</title>
       <link>https://www.anthropic.com/research/building-effective-agents</link>
@@ -19,6 +19,12 @@
       <link>https://www.anthropic.com/research/the-anthropic-economic-index</link>
       <guid isPermaLink="true">https://www.anthropic.com/research/the-anthropic-economic-index</guid>
       <pubDate>Mon, 10 Feb 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How people use Claude for support, advice, and companionship</title>
+      <link>https://www.anthropic.com/research/how-people-use-claude-for-support-advice-and-companionship</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/how-people-use-claude-for-support-advice-and-companionship</guid>
+      <pubDate>Fri, 27 Jun 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Effective context engineering for AI agents</title>
@@ -57,6 +63,12 @@
       <pubDate>Thu, 15 Jan 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Disempowerment patterns in real-world AI usage</title>
+      <link>https://www.anthropic.com/research/disempowerment-patterns</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/disempowerment-patterns</guid>
+      <pubDate>Wed, 28 Jan 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Building a C compiler with a team of parallel Claudes</title>
       <link>https://www.anthropic.com/research/building-c-compiler</link>
       <guid isPermaLink="true">https://www.anthropic.com/research/building-c-compiler</guid>
@@ -73,6 +85,12 @@
       <link>https://www.anthropic.com/research/measuring-agent-autonomy</link>
       <guid isPermaLink="true">https://www.anthropic.com/research/measuring-agent-autonomy</guid>
       <pubDate>Wed, 18 Feb 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>What 81,000 people want from AI</title>
+      <link>https://www.anthropic.com/research/</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/</guid>
+      <pubDate>Wed, 18 Mar 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Long-running Claude for scientific computing</title>
