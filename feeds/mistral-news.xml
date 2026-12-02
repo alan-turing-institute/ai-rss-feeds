@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 16:47:47 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:49:30 +0000</lastBuildDate>
     <item>
       <title>Bringing open AI models to the frontier</title>
       <link>https://mistral.ai/news/about-mistral-ai/</link>
@@ -590,6 +590,13 @@
       <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Le Chonk brings the brains. Studio puts it to work.</title>
+      <link>https://mistral.ai/news/build-with-studio/</link>
+      <description>Build and deploy enterprise agents, workflows and apps faster, with control over your models, data and infrastructure.</description>
+      <guid isPermaLink="true">https://mistral.ai/news/build-with-studio/</guid>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Introducing Mistral Multimodal Embed</title>
       <link>https://mistral.ai/news/mistral-multimodal-embed/</link>
       <description>Mistral Multimodal Embed, aka Clipstral, is an open-weight 1.2B multimodal embedding model for images, videos and multilingual text, leading zero-shot classification and retrieval.</description>
@@ -604,11 +611,16 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Le Chonk brings the brains. Studio puts it to work.</title>
-      <link>https://mistral.ai/news/build-with-studio/</link>
-      <description>Build and deploy enterprise agents, workflows and apps faster, with control over your models, data and infrastructure.</description>
-      <guid isPermaLink="true">https://mistral.ai/news/build-with-studio/</guid>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding</title>
+      <link>https://mistral.ai/news/keyrings-textorca-watermark/</link>
+      <guid isPermaLink="true">https://mistral.ai/news/keyrings-textorca-watermark/</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Content authenticity and detection tools for generative AI transparency</title>
+      <link>https://mistral.ai/news/content-authenticity/</link>
+      <guid isPermaLink="true">https://mistral.ai/news/content-authenticity/</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

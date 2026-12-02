@@ -7,21 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 19:46:11 +0000</lastBuildDate>
-    <item>
-      <title>Open sourcing our testing framework Inspect</title>
-      <link>https://www.aisi.gov.uk/blog/open-sourcing-our-testing-framework-inspect</link>
-      <description>We open-sourced our framework for large language model evaluation, which provides facilities for prompt engineering, tool usage, multi-turn dialogue, and model-graded evaluations.</description>
-      <guid isPermaLink="true">https://www.aisi.gov.uk/blog/open-sourcing-our-testing-framework-inspect</guid>
-      <pubDate>Sun, 21 Apr 2024 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>International Scientific Report on the Safety of Advanced AI: Interim Report</title>
-      <link>https://www.aisi.gov.uk/blog/international-scientific-report-on-the-safety-of-advanced-ai-interim-report</link>
-      <description>This is an up-to-date, evidence-based report on the science of advanced AI safety. It highlights findings about AI progress, risks, and areas of disagreement in the field. The report is chaired by Yoshua Bengio and coordinated by AISI.</description>
-      <guid isPermaLink="true">https://www.aisi.gov.uk/blog/international-scientific-report-on-the-safety-of-advanced-ai-interim-report</guid>
-      <pubDate>Fri, 17 May 2024 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 02 Dec 2026 16:49:31 +0000</lastBuildDate>
     <item>
       <title>Advanced AI evaluations at AISI: May update</title>
       <link>https://www.aisi.gov.uk/blog/advanced-ai-evaluations-may-update</link>
@@ -704,6 +690,20 @@
       <description>We share results from our hardest cyber range test yet, their implications and what they mean for measuring AI cyber capabilities</description>
       <guid isPermaLink="true">https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How AI systems are becoming harder to monitor</title>
+      <link>https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor</link>
+      <description>Our pre-deployment testing indicates that several of the properties that make AI systems monitorable are weakening. We set out what we’ve found, what others are reporting, and what it means for oversight.</description>
+      <guid isPermaLink="true">https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Technical primer: The monitorability of frontier AI systems</title>
+      <link>https://www.aisi.gov.uk/blog/technical-primer-the-monitorability-of-frontier-ai-systems</link>
+      <description>An introduction to AI monitorability: how we oversee what AI systems are doing, the challenges, and how best practice can help.</description>
+      <guid isPermaLink="true">https://www.aisi.gov.uk/blog/technical-primer-the-monitorability-of-frontier-ai-systems</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

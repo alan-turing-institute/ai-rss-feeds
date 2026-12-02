@@ -7,13 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 16:45:42 +0000</lastBuildDate>
-    <item>
-      <title>Indigenous Pathfinders in AI: Discover the Third Cohort’s Ideas in Action</title>
-      <link>https://mila.quebec/en/news/indigenous-pathfinders-in-ai-discover-the-third-cohorts-ideas-in-action</link>
-      <guid isPermaLink="true">https://mila.quebec/en/news/indigenous-pathfinders-in-ai-discover-the-third-cohorts-ideas-in-action</guid>
-      <pubDate>Wed, 02 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 02 Dec 2026 16:49:32 +0000</lastBuildDate>
     <item>
       <title>Worldmodeldata and Mila partner to prove scaling law for world models</title>
       <link>https://mila.quebec/en/news/worldmodeldata-and-mila-partner-to-prove-scaling-law-for-world-models</link>
@@ -67,6 +61,12 @@
       <link>https://mila.quebec/en/news/over-90-mila-affiliated-scientific-papers-accepted-at-neurips-2026</link>
       <guid isPermaLink="true">https://mila.quebec/en/news/over-90-mila-affiliated-scientific-papers-accepted-at-neurips-2026</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>A Fifth Edition for the Mila EDI Scholarship Program</title>
+      <link>https://mila.quebec/en/news/a-fifth-edition-for-the-mila-edi-scholarship-program</link>
+      <guid isPermaLink="true">https://mila.quebec/en/news/a-fifth-edition-for-the-mila-edi-scholarship-program</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
