@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 22:45:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 04:50:41 +0000</lastBuildDate>
     <item>
       <title>Partnering with Scale to bring generative AI to enterprises</title>
       <link>https://www.anthropic.com/news/partnering-with-scale</link>
@@ -73,12 +73,6 @@
       <link>https://www.anthropic.com/news/anthropic-partners-with-u-s-national-labs-for-first-1-000-scientist-ai-jam</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/anthropic-partners-with-u-s-national-labs-for-first-1-000-scientist-ai-jam</guid>
       <pubDate>Fri, 28 Feb 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Introducing Claude for Education</title>
-      <link>https://www.anthropic.com/news/introducing-claude-for-education</link>
-      <guid isPermaLink="true">https://www.anthropic.com/news/introducing-claude-for-education</guid>
-      <pubDate>Wed, 02 Apr 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Detecting and countering malicious uses of Claude: March 2025</title>
@@ -393,13 +387,6 @@
       <pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Introducing Claude Opus 5.5</title>
-      <link>https://www.anthropic.com/news/claude-opus-5-5</link>
-      <description>Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads.</description>
-      <guid isPermaLink="true">https://www.anthropic.com/news/claude-opus-5-5</guid>
-      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Introducing Claude Sonnet 5.5</title>
       <link>https://www.anthropic.com/news/claude-sonnet-5-5</link>
       <description>Claude Sonnet 5.5 is a clear upgrade over Claude Sonnet 5, runs 30%+ faster, and costs up to 30% less for most work.</description>
@@ -559,6 +546,12 @@
       <description>Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.</description>
       <guid isPermaLink="true">https://www.anthropic.com/news/ipo-close</guid>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Joint statement on transition to post-quantum cryptography</title>
+      <link>https://www.anthropic.com/news/joint-statement-post-quantum-cryptography</link>
+      <guid isPermaLink="true">https://www.anthropic.com/news/joint-statement-post-quantum-cryptography</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
