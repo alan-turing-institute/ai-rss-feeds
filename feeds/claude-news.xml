@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 16:49:29 +0000</lastBuildDate>
-    <item>
-      <title>The enterprise guide to securing coding agents</title>
-      <link>https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents</link>
-      <description>How security and technical leaders can understand and bound risk as they scale Claude Code</description>
-      <guid isPermaLink="true">https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 03 Dec 2026 19:45:11 +0000</lastBuildDate>
     <item>
       <title>Zero data retention with Enterprise Frontier Safeguards is now in beta</title>
       <link>https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards</link>
@@ -82,6 +75,13 @@
       <description>Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give customers more choice in how they build agents and where they deploy Claude.</description>
       <guid isPermaLink="true">https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Understanding the business value of Claude Code</title>
+      <link>https://claude.com/resources/articles/understanding-the-business-value-of-claude-code</link>
+      <description>We share findings from the IDC study, sponsored by Anthropic, of how four enterprises use Claude Code across the software development life cycle and the value they have realized.</description>
+      <guid isPermaLink="true">https://claude.com/resources/articles/understanding-the-business-value-of-claude-code</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

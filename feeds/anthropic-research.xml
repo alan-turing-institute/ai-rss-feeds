@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 22:46:06 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 19:45:11 +0000</lastBuildDate>
     <item>
       <title>Building effective agents</title>
       <link>https://www.anthropic.com/research/building-effective-agents</link>
@@ -197,7 +197,6 @@
     <item>
       <title>Claude-shaped science</title>
       <link>https://www.anthropic.com/research/claude-shaped-science</link>
-      <description>Guest author Prof. Matthew Schwartz describes what happened when he stopped fighting Claude and allowed Claude to find “Claude-shaped” problems: ones best suited to the capabilities of the current generation of LLM tools. This led him to build BootLoops, a toolkit for exact calculations in quantitative science, which he has been applying across scientific fields alongside experts.</description>
       <guid isPermaLink="true">https://www.anthropic.com/research/claude-shaped-science</guid>
       <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
     </item>
@@ -385,6 +384,13 @@
       <description>We studied how about 2,000 Claude users’ wellbeing relates to their AI use. How they approached AI tended to be more closely linked to wellbeing than how much they used Claude.</description>
       <guid isPermaLink="true">https://www.anthropic.com/research/wellbeing-ai-use</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Looking back on the 2026 midterms</title>
+      <link>https://www.anthropic.com/research/2026-midterms</link>
+      <description>We look at how people used Claude during the 2026 US midterms. On Election Day, about 10% of US Claude.ai conversations touched on politics, and most election conversations involved users seeking information.</description>
+      <guid isPermaLink="true">https://www.anthropic.com/research/2026-midterms</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
