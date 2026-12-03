@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 19:45:58 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 16:48:20 +0000</lastBuildDate>
     <item>
       <title>Bringing open AI models to the frontier</title>
       <link>https://mistral.ai/news/about-mistral-ai/</link>
@@ -611,6 +611,13 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>GLM-5.4 is now available on Mistral Cloud, on day zero.</title>
+      <link>https://mistral.ai/news/glm-5-4/</link>
+      <description>Mistral Cloud now offers GLM-5.4, Z.ai’s flagship coding and agentic model, featuring advanced reasoning, image input support, and a 1M-token context window.</description>
+      <guid isPermaLink="true">https://mistral.ai/news/glm-5-4/</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Content authenticity and detection tools for generative AI transparency</title>
       <link>https://mistral.ai/news/content-authenticity/</link>
       <guid isPermaLink="true">https://mistral.ai/news/content-authenticity/</guid>
@@ -623,11 +630,11 @@
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>GLM-5.4 is now available on Mistral Cloud, on day zero.</title>
-      <link>https://mistral.ai/news/glm-5-4/</link>
-      <description>Mistral Cloud now offers GLM-5.4, Z.ai’s flagship coding and agentic model, featuring advanced reasoning, image input support, and a 1M-token context window.</description>
-      <guid isPermaLink="true">https://mistral.ai/news/glm-5-4/</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Introducing Mistral Crash Dynamics.</title>
+      <link>https://mistral.ai/news/mistral-crash-dynamics/</link>
+      <description>A physics foundation model from our Forged models family, built for one of engineering's hardest problems.</description>
+      <guid isPermaLink="true">https://mistral.ai/news/mistral-crash-dynamics/</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
