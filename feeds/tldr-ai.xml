@@ -7,13 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 16:48:20 +0000</lastBuildDate>
-    <item>
-      <title>Anthropic R&amp;D accelerates 📈, GPT-6 Cyber 🔐, Inkling 2 Small 🧠</title>
-      <link>https://tldr.tech/ai/2026-11-06</link>
-      <guid isPermaLink="true">https://tldr.tech/ai/2026-11-06</guid>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 04 Dec 2026 16:45:30 +0000</lastBuildDate>
     <item>
       <title>AI R&amp;D accelerates 📈, OpenAI at $1.25T 💰, GitHub’s multiplayer harness 🤖</title>
       <link>https://tldr.tech/ai/2026-11-09</link>
@@ -127,6 +121,12 @@
       <link>https://tldr.tech/ai/2026-12-03</link>
       <guid isPermaLink="true">https://tldr.tech/ai/2026-12-03</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Qwen 4 🤖, Cognition hits $78B 💰, Anthropic’s honeytokens 🍯</title>
+      <link>https://tldr.tech/ai/2026-12-04</link>
+      <guid isPermaLink="true">https://tldr.tech/ai/2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
