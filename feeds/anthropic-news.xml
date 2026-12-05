@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 19:45:16 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 22:45:13 +0000</lastBuildDate>
     <item>
       <title>Partnering with Scale to bring generative AI to enterprises</title>
       <link>https://www.anthropic.com/news/partnering-with-scale</link>
@@ -312,6 +312,12 @@
       <title>Claude Science, an AI workbench for scientists, is now available</title>
       <link>https://www.anthropic.com/news/claude-science-ai-workbench</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/claude-science-ai-workbench</guid>
+      <pubDate>Tue, 30 Jun 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Redeploying Fable 5</title>
+      <link>https://www.anthropic.com/news/redeploying-fable-5</link>
+      <guid isPermaLink="true">https://www.anthropic.com/news/redeploying-fable-5</guid>
       <pubDate>Tue, 30 Jun 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
