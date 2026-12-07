@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 19:45:09 +0000</lastBuildDate>
-    <item>
-      <title>Open-sourcing AstaBrief, the fast report-generation model in Asta</title>
-      <link>https://allenai.org/blog/astabrief</link>
-      <description>We’re releasing AstaBrief, an 8B open-weights model for generating cited scientific reports, available in Asta’s…</description>
-      <guid isPermaLink="true">https://allenai.org/blog/astabrief</guid>
-      <pubDate>Sat, 31 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 07 Dec 2026 19:47:40 +0000</lastBuildDate>
     <item>
       <title>Now in Nature: Retrofitting language models to operate over bytes</title>
       <link>https://allenai.org/blog/bolmo-nature</link>
@@ -70,6 +63,13 @@
       <description>Beyond the Model is a series of releases spanning model training, scientific and web research agents, and…</description>
       <guid isPermaLink="true">https://allenai.org/blog/beyond-the-model</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Introducing Vernier, our new model that learns how the land shapes surface weather at high resolutions</title>
+      <link>https://allenai.org/blog/weather-downscaling</link>
+      <description>Vernier increases the resolution of NOAA’s operational forecasts 30-fold, using OlmoEarth embeddings and terrain,…</description>
+      <guid isPermaLink="true">https://allenai.org/blog/weather-downscaling</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
