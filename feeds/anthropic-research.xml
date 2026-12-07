@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 22:45:07 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 22:45:08 +0000</lastBuildDate>
     <item>
       <title>A General Language Assistant as a Laboratory for Alignment</title>
       <link>https://www.anthropic.com/research/a-general-language-assistant-as-a-laboratory-for-alignment</link>
@@ -109,6 +109,12 @@
       <link>https://www.anthropic.com/research/measuring-agent-autonomy</link>
       <guid isPermaLink="true">https://www.anthropic.com/research/measuring-agent-autonomy</guid>
       <pubDate>Wed, 18 Feb 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Labor market impacts of AI: A new measure and early evidence</title>
+      <link>https://www.anthropic.com/research/labor-market-impacts</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/labor-market-impacts</guid>
+      <pubDate>Thu, 05 Mar 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>What 81,000 people want from AI</title>
@@ -219,6 +225,12 @@
       <pubDate>Fri, 25 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>What work can robots do?</title>
+      <link>https://www.anthropic.com/research/what-work-can-robots-do</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/what-work-can-robots-do</guid>
+      <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Claude-shaped science</title>
       <link>https://www.anthropic.com/research/claude-shaped-science</link>
       <guid isPermaLink="true">https://www.anthropic.com/research/claude-shaped-science</guid>
@@ -227,7 +239,6 @@
     <item>
       <title>Investigating unintended model actions in our evaluations and internal use</title>
       <link>https://www.anthropic.com/research/investigating-unintended-model-actions</link>
-      <description>This report describes examples of unintended model actions we’ve observed during evaluations and internal use of Claude.</description>
       <guid isPermaLink="true">https://www.anthropic.com/research/investigating-unintended-model-actions</guid>
       <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
     </item>
@@ -415,6 +426,13 @@
       <description>Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.</description>
       <guid isPermaLink="true">https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Can coding agents accelerate social science?</title>
+      <link>https://www.anthropic.com/research/social-science-rct</link>
+      <description>We randomly gave 400 social scientists access to Claude Code. After six months, they had started 14% more empirical projects than a control group, but hadn’t submitted or posted more papers.</description>
+      <guid isPermaLink="true">https://www.anthropic.com/research/social-science-rct</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
