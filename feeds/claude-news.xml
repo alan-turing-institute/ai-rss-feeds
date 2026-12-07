@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 16:45:29 +0000</lastBuildDate>
-    <item>
-      <title>KPMG's Todd Lohr on AI when your data is also your clients' data</title>
-      <link>https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data</link>
-      <description>Todd Lohr, KPMG US Vice Chair and Head of Client Technology &amp; Innovation, on adopting frontier AI and building safeguards at the same time, and what that means for a firm that holds its clients' most sensitive data.</description>
-      <guid isPermaLink="true">https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 07 Dec 2026 16:45:13 +0000</lastBuildDate>
     <item>
       <title>MCP servers can now ship skills, run tasks, and more with Claude</title>
       <link>https://claude.com/resources/articles/skills-over-mcp-tasks-and-more</link>
@@ -83,6 +76,13 @@
       <description>We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.</description>
       <guid isPermaLink="true">https://www.anthropic.com/research/honeytokens</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How Anthropic's engineers turn ideas into AI agents</title>
+      <link>https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents</link>
+      <description>The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.</description>
+      <guid isPermaLink="true">https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

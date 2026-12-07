@@ -7,13 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 16:45:30 +0000</lastBuildDate>
-    <item>
-      <title>AI R&amp;D accelerates 📈, OpenAI at $1.25T 💰, GitHub’s multiplayer harness 🤖</title>
-      <link>https://tldr.tech/ai/2026-11-09</link>
-      <guid isPermaLink="true">https://tldr.tech/ai/2026-11-09</guid>
-      <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 07 Dec 2026 16:45:11 +0000</lastBuildDate>
     <item>
       <title>Claude Fable 5.2 ✨, Meta Ember 🤖, Google’s new TPUs ⚡</title>
       <link>https://tldr.tech/ai/2026-11-10</link>
@@ -127,6 +121,12 @@
       <link>https://tldr.tech/ai/2026-12-04</link>
       <guid isPermaLink="true">https://tldr.tech/ai/2026-12-04</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Gemini growth 📈, Anthropic OpenAI cryptography 🔒, harness bitter lesson 👨‍💻</title>
+      <link>https://tldr.tech/ai/2026-12-07</link>
+      <guid isPermaLink="true">https://tldr.tech/ai/2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

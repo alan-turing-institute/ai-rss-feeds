@@ -7,13 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 13:45:28 +0000</lastBuildDate>
-    <item>
-      <title>Can AI understand culture?</title>
-      <link>https://cohere.com/blog/can-ai-understand-culture</link>
-      <guid isPermaLink="true">https://cohere.com/blog/can-ai-understand-culture</guid>
-      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 07 Dec 2026 16:45:13 +0000</lastBuildDate>
     <item>
       <title>Introducing Confidential Computing on Cohere Model Vault</title>
       <link>https://cohere.com/blog/introducing-confidential-computing-on-cohere-model-vault</link>
@@ -97,6 +91,12 @@
       <link>https://cohere.com/blog/what-is-an-agent-harness</link>
       <guid isPermaLink="true">https://cohere.com/blog/what-is-an-agent-harness</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Sovereign AI in Germany</title>
+      <link>https://cohere.com/blog/sovereign-ai-in-germany</link>
+      <guid isPermaLink="true">https://cohere.com/blog/sovereign-ai-in-germany</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
