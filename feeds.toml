@@ -159,6 +159,7 @@ min_item_count = 67
 # description; featured cards use a <time datetime="..."> for the date and
 # have no description in the markup.
 [feeds.spacex-ai-news]
+broken = true
 feed_title = "SpaceX AI News"
 feed_description = "SpaceX AI News: Research, product & company updates."
 source_url = "https://x.ai/news"
