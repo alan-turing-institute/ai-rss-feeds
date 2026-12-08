@@ -147,29 +147,21 @@ item_date_selector = "footer div:first-child p ::text"
 item_description_selector = "h2 + p ::text"
 min_item_count = 67
 
-# x.ai sits behind Cloudflare bot management which blocks Scrapy's TLS
-# fingerprint; `impersonate` routes the fetch through curl_cffi.
-# Page has three item layouts (hero, featured cards, "All posts" list); all
-# share the `a[href^='/news/']` anchor. The hero repeats its title in h1 and
-# h2, so the title selector deliberately skips h2 to avoid a doubled title.
-# Each layout renders its date and description differently, so both
-# selectors union per-layout markers: hero uses a `font-medium` <p> for the
-# date and a `leading-relaxed` <p> for the description; the "All posts"
-# list uses a `text-xs` <div> for the date and a `line-clamp-1` <p> for the
-# description; featured cards use a <time datetime="..."> for the date and
-# have no description in the markup.
+# x.ai/news now redirects to spacexsi.com/news (x.ai itself still serves a
+# Cloudflare challenge to non-browser clients). The new page embeds all posts
+# as a `posts` array in the Next.js Flight data. If this starts getting
+# Cloudflare challenges, add `impersonate = "chrome"` (the old x.ai setup).
 [feeds.spacex-ai-news]
-broken = true
-feed_title = "SpaceX AI News"
-feed_description = "SpaceX AI News: Research, product & company updates."
-source_url = "https://x.ai/news"
-impersonate = "chrome"
-item_container_selector = "a[href^='/news/']"
-item_title_selector = "h1::text, h3::text"
-item_link_selector = "::attr(href)"
-item_date_selector = "p[class*='font-medium']::text, div[class*='text-primary/60'][class*='text-xs']::text, time::attr(datetime)"
-item_description_selector = "p[class*='leading-relaxed']::text, p[class*='line-clamp-1']::text"
-min_item_count = 65
+feed_title = "SpaceX SI News"
+feed_description = "SpaceX SI News: Research, product & company updates."
+source_url = "https://spacexsi.com/news"
+format = "json"
+item_container_selector = ".. | objects | select(has(\"slug\") and has(\"publishDate\"))"
+item_title_selector = ".title"
+item_link_selector = "\"/news/\" + .slug"
+item_date_selector = ".publishDate"
+item_description_selector = ".description"
+min_item_count = 28
 
 # Listing pages are paginated (page 2+ via ?page=... AJAX query) with no
 # embedded JSON of the item list (just Drupal settings), so per the

@@ -10,8 +10,8 @@
     <language>en</language>
     <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
     <item>
-      <title>SpaceX AI News broken</title>
-      <description><![CDATA[The <b>SpaceX AI News</b> feed (<a href="https://raw.githubusercontent.com/alan-turing-institute/ai-rss-feeds/refs/heads/main/feeds/spacex-ai-news.xml">feeds/spacex-ai-news.xml</a>) is broken and not currently updating.]]></description>
+      <title>SpaceX AI News renamed and moved</title>
+      <description><![CDATA[x.ai/news now redirects to spacexsi.com/news, so the <b>SpaceX AI News</b> feed has been renamed <b>SpaceX SI News</b> and now scrapes the new site (<a href="https://raw.githubusercontent.com/alan-turing-institute/ai-rss-feeds/refs/heads/main/feeds/spacex-ai-news.xml">feeds/spacex-ai-news.xml</a>) now scrapes the new site. Item links have changed to spacexsi.com, so your reader may show older posts as new once.]]></description>
       <guid isPermaLink="false">2026-12-08/spacex-ai-news</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>

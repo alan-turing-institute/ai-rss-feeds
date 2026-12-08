@@ -23,7 +23,7 @@ Or you can import selected feeds by copying the URL of the XML files in the belo
 | [Cosine Blog](https://cosine.sh/blog) | [feeds/cosine-blog.xml](https://raw.githubusercontent.com/alan-turing-institute/ai-rss-feeds/refs/heads/main/feeds/cosine-blog.xml) |
 | [Mila News (Quebec AI Institute)](https://mila.quebec/en/news) | [feeds/mila-news.xml](https://raw.githubusercontent.com/alan-turing-institute/ai-rss-feeds/refs/heads/main/feeds/mila-news.xml) |
 | [Mistral News](https://mistral.ai/news) | [feeds/mistral-news.xml](https://raw.githubusercontent.com/alan-turing-institute/ai-rss-feeds/refs/heads/main/feeds/mistral-news.xml) |
-| \* [SpaceX AI News](https://x.ai/news) | [feeds/spacex-ai-news.xml](https://raw.githubusercontent.com/alan-turing-institute/ai-rss-feeds/refs/heads/main/feeds/spacex-ai-news.xml) |
+| [SpaceX SI News](https://spacexsi.com/news) | [feeds/spacex-ai-news.xml](https://raw.githubusercontent.com/alan-turing-institute/ai-rss-feeds/refs/heads/main/feeds/spacex-ai-news.xml) |
 | [TLDR AI](https://tldr.tech/ai/archives) | [feeds/tldr-ai.xml](https://raw.githubusercontent.com/alan-turing-institute/ai-rss-feeds/refs/heads/main/feeds/tldr-ai.xml) |
 | \* [Turing Blog (Alan Turing Institute)](https://www.turing.ac.uk/blog) | [feeds/turing-blog.xml](https://raw.githubusercontent.com/alan-turing-institute/ai-rss-feeds/refs/heads/main/feeds/turing-blog.xml) |
 | \* [Turing News (Alan Turing Institute)](https://www.turing.ac.uk/news) | [feeds/turing-news.xml](https://raw.githubusercontent.com/alan-turing-institute/ai-rss-feeds/refs/heads/main/feeds/turing-news.xml) |
@@ -34,7 +34,7 @@ Or you can import selected feeds by copying the URL of the XML files in the belo
 
 Subscribe to [AI RSS Feeds News](https://raw.githubusercontent.com/alan-turing-institute/ai-rss-feeds/refs/heads/main/feeds/ai-rss-feeds-news.xml) to get these updates in your RSS reader.
 
-- 8 Dec 2026: Marked SpaceX AI News feed as broken.
+- 8 Dec 2026: SpaceX AI News renamed SpaceX SI News and moved: x.ai/news now redirects to spacexsi.com/news, so the feed scrapes the new site. Item links have changed, so your reader may show older posts as new once.
 - 15 Oct 2026: Marked Turing News feed as broken.
 - 8 Oct 2026: Added the AI RSS Feeds News feed, carrying the news below.
 - 8 Oct 2026: Added Claude News feed, replacing the deprecated Claude Blog feed (claude.com/blog now redirects to claude.com/resources/articles). The old `feeds/claude-blog.xml` remains but will no longer be updated.
