@@ -7,21 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 19:45:09 +0000</lastBuildDate>
-    <item>
-      <title>Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud</title>
-      <link>https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud</link>
-      <description>Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).</description>
-      <guid isPermaLink="true">https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Claude projects are now in beta on Team and Enterprise plans</title>
-      <link>https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise</link>
-      <description>Start one conversation, and Claude runs the work in parallel threads.</description>
-      <guid isPermaLink="true">https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 09 Dec 2026 16:46:40 +0000</lastBuildDate>
     <item>
       <title>Run Claude on premises via AWS AI Factories</title>
       <link>https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories</link>
@@ -63,6 +49,20 @@
       <description>The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.</description>
       <guid isPermaLink="true">https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Unhobbling agent harnesses</title>
+      <link>https://claude.dev/blog/unhobbling-agent-harnesses/</link>
+      <description>Common harness anti-patterns that hobble frontier models, and two commands in the claude-api skill, harness-audit and prompt-audit, to help you find and fix them.</description>
+      <guid isPermaLink="true">https://claude.dev/blog/unhobbling-agent-harnesses/</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Our PRs doubled every 45 days. Here's how code review kept up.</title>
+      <link>https://claude.dev/blog/our-prs-doubled-every-45-days/</link>
+      <description>How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes.</description>
+      <guid isPermaLink="true">https://claude.dev/blog/our-prs-doubled-every-45-days/</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Bringing QuickBooks Financial Platform into Claude</title>
