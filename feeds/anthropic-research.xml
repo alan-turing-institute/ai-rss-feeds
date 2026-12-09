@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 22:45:25 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 13:45:28 +0000</lastBuildDate>
     <item>
       <title>A General Language Assistant as a Laboratory for Alignment</title>
       <link>https://www.anthropic.com/research/a-general-language-assistant-as-a-laboratory-for-alignment</link>
@@ -43,12 +43,6 @@
       <link>https://www.anthropic.com/research/the-anthropic-economic-index</link>
       <guid isPermaLink="true">https://www.anthropic.com/research/the-anthropic-economic-index</guid>
       <pubDate>Mon, 10 Feb 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>How people use Claude for support, advice, and companionship</title>
-      <link>https://www.anthropic.com/research/how-people-use-claude-for-support-advice-and-companionship</link>
-      <guid isPermaLink="true">https://www.anthropic.com/research/how-people-use-claude-for-support-advice-and-companionship</guid>
-      <pubDate>Fri, 27 Jun 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Effective context engineering for AI agents</title>
@@ -109,6 +103,12 @@
       <link>https://www.anthropic.com/research/measuring-agent-autonomy</link>
       <guid isPermaLink="true">https://www.anthropic.com/research/measuring-agent-autonomy</guid>
       <pubDate>Wed, 18 Feb 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Anthropic Education Report: The AI Fluency Index</title>
+      <link>https://www.anthropic.com/research/AI-fluency-index</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/AI-fluency-index</guid>
+      <pubDate>Mon, 23 Feb 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Labor market impacts of AI: A new measure and early evidence</title>
