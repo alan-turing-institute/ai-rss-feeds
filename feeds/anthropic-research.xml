@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 13:45:28 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 19:45:34 +0000</lastBuildDate>
     <item>
       <title>A General Language Assistant as a Laboratory for Alignment</title>
       <link>https://www.anthropic.com/research/a-general-language-assistant-as-a-laboratory-for-alignment</link>
@@ -123,12 +123,6 @@
       <pubDate>Wed, 18 Mar 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Long-running Claude for scientific computing</title>
-      <link>https://www.anthropic.com/research/long-running-claude</link>
-      <guid isPermaLink="true">https://www.anthropic.com/research/long-running-claude</guid>
-      <pubDate>Mon, 23 Mar 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Introducing our Science Blog</title>
       <link>https://www.anthropic.com/research/introducing-anthropic-science</link>
       <guid isPermaLink="true">https://www.anthropic.com/research/introducing-anthropic-science</guid>
@@ -151,12 +145,6 @@
       <link>https://www.anthropic.com/research/claude-code-auto-mode</link>
       <guid isPermaLink="true">https://www.anthropic.com/research/claude-code-auto-mode</guid>
       <pubDate>Wed, 25 Mar 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Automated Alignment Researchers: Using large language models to scale scalable oversight</title>
-      <link>https://www.anthropic.com/research/automated-alignment-researchers</link>
-      <guid isPermaLink="true">https://www.anthropic.com/research/automated-alignment-researchers</guid>
-      <pubDate>Tue, 14 Apr 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Announcing the Anthropic Economic Index Survey</title>
@@ -225,12 +213,6 @@
       <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Claude-shaped science</title>
-      <link>https://www.anthropic.com/research/claude-shaped-science</link>
-      <guid isPermaLink="true">https://www.anthropic.com/research/claude-shaped-science</guid>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Investigating unintended model actions in our evaluations and internal use</title>
       <link>https://www.anthropic.com/research/investigating-unintended-model-actions</link>
       <guid isPermaLink="true">https://www.anthropic.com/research/investigating-unintended-model-actions</guid>
@@ -239,7 +221,6 @@
     <item>
       <title>Designing more efficient quantum circuits with Claude</title>
       <link>https://www.anthropic.com/research/designing-efficient-quantum-circuits</link>
-      <description>We gave Claude plain-language specifications for eight quantum circuits, along with an automated evaluator to check and score its designs. Working largely on its own, Claude improved on the best published circuits, in some cases by an order of magnitude or more, which could bring practical quantum computers closer than previously anticipated.</description>
       <guid isPermaLink="true">https://www.anthropic.com/research/designing-efficient-quantum-circuits</guid>
       <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
     </item>
@@ -324,12 +305,6 @@
       <description>We analyzed 207,000 research sessions to learn how Claude is used in science, why some tasks get more use than others, and how AI could speed up discovery.</description>
       <guid isPermaLink="true">https://www.anthropic.com/research/how-researchers-use-claude</guid>
       <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Project EVE: Claude plays MMORPGs</title>
-      <link>https://www.anthropic.com/research/project-eve-claude-plays-mmorpgs</link>
-      <guid isPermaLink="true">https://www.anthropic.com/research/project-eve-claude-plays-mmorpgs</guid>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>The components of agent memory</title>
@@ -427,6 +402,13 @@
       <description>Nolan Koblischke, a PhD student in astrophysics at the University of Toronto, explains how he used Claude to find a bright new dwarf planet candidate in public telescope archives, in parallel with a team at MIT.</description>
       <guid isPermaLink="true">https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The political economy of multi-agent governance</title>
+      <link>https://www.anthropic.com/research/multi-agent-governance</link>
+      <description>How well-known problems in political economy map to the problems that arise when large groups of AI agents work together.</description>
+      <guid isPermaLink="true">https://www.anthropic.com/research/multi-agent-governance</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
