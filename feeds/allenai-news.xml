@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 19:47:40 +0000</lastBuildDate>
-    <item>
-      <title>Now in Nature: Retrofitting language models to operate over bytes</title>
-      <link>https://allenai.org/blog/bolmo-nature</link>
-      <description>The technique behind Bolmo, Ai2’s fully open byte-level language models, is now published in Nature, with new…</description>
-      <guid isPermaLink="true">https://allenai.org/blog/bolmo-nature</guid>
-      <pubDate>Sat, 31 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 10 Dec 2026 16:45:44 +0000</lastBuildDate>
     <item>
       <title>Ai2 at COLM 2026: Open research, from models to agents for science</title>
       <link>https://allenai.org/blog/colm-2026-recap</link>
@@ -69,6 +62,13 @@
       <link>https://allenai.org/blog/weather-downscaling</link>
       <description>Vernier increases the resolution of NOAA’s operational forecasts 30-fold, using OlmoEarth embeddings and terrain,…</description>
       <guid isPermaLink="true">https://allenai.org/blog/weather-downscaling</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Training the next Olmo with Google Cloud TPUs</title>
+      <link>https://allenai.org/blog/google-cloud-neurips</link>
+      <description>At NeurIPS, we’re sharing early results from our research collaboration with Google Cloud and fresh insights from…</description>
+      <guid isPermaLink="true">https://allenai.org/blog/google-cloud-neurips</guid>
       <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
