@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 16:45:06 +0000</lastBuildDate>
-    <item>
-      <title>Safety cases at AISI</title>
-      <link>https://www.aisi.gov.uk/blog/safety-cases-at-aisi</link>
-      <description>As a complement to our empirical evaluations of frontier AI models, AISI is planning a series of collaborations and research projects sketching safety cases for more advanced models than exist today, focusing on risks from loss of control and autonomy. By a safety case, we mean a structured argument that an AI system is safe within a particular training or deployment context.</description>
-      <guid isPermaLink="true">https://www.aisi.gov.uk/blog/safety-cases-at-aisi</guid>
-      <pubDate>Fri, 23 Aug 2024 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 10 Dec 2026 13:45:46 +0000</lastBuildDate>
     <item>
       <title>Cross-post: "Interviewing AI researchers on automation of AI R&amp;D" by Epoch AI</title>
       <link>https://www.aisi.gov.uk/blog/interviewing-researchers-on-automation</link>
@@ -704,6 +697,13 @@
       <description>Kimi K3.1 Pro matches the performance of Claude Mythos 5 on our new cyber ranges – the first open weight model to reach this capability level.</description>
       <guid isPermaLink="true">https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Towards safer frontier AI development: our first technical best practices</title>
+      <link>https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices</link>
+      <description>Our first version of technical best practices cover monitoring, transparency on AI R&amp;D acceleration and risk documentation for high-stakes activities.</description>
+      <guid isPermaLink="true">https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
