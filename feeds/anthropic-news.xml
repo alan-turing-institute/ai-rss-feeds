@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 22:45:13 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 01:49:40 +0000</lastBuildDate>
     <item>
       <title>Partnering with Scale to bring generative AI to enterprises</title>
       <link>https://www.anthropic.com/news/partnering-with-scale</link>
@@ -99,12 +99,6 @@
       <pubDate>Fri, 27 Jun 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Claude for Financial Services</title>
-      <link>https://www.anthropic.com/news/claude-for-financial-services</link>
-      <guid isPermaLink="true">https://www.anthropic.com/news/claude-for-financial-services</guid>
-      <pubDate>Tue, 15 Jul 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Claude Opus 4.1</title>
       <link>https://www.anthropic.com/news/claude-opus-4-1</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/claude-opus-4-1</guid>
@@ -151,12 +145,6 @@
       <link>https://www.anthropic.com/news/anthropic-and-iceland-announce-one-of-the-world-s-first-national-ai-education-pilots</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/anthropic-and-iceland-announce-one-of-the-world-s-first-national-ai-education-pilots</guid>
       <pubDate>Tue, 04 Nov 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Accenture and Anthropic launch multi-year partnership to move enterprises from AI pilots to production</title>
-      <link>https://www.anthropic.com/news/anthropic-accenture-partnership</link>
-      <guid isPermaLink="true">https://www.anthropic.com/news/anthropic-accenture-partnership</guid>
-      <pubDate>Tue, 09 Dec 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Donating the Model Context Protocol and establishing the Agentic AI Foundation</title>
@@ -249,12 +237,6 @@
       <pubDate>Wed, 13 May 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>PwC is deploying Claude to build technology, execute deals, and reinvent enterprise functions for clients</title>
-      <link>https://www.anthropic.com/news/pwc-expanded-partnership</link>
-      <guid isPermaLink="true">https://www.anthropic.com/news/pwc-expanded-partnership</guid>
-      <pubDate>Thu, 14 May 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Anthropic forms $200 million partnership with the Gates Foundation</title>
       <link>https://www.anthropic.com/news/gates-foundation-partnership</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/gates-foundation-partnership</guid>
@@ -301,12 +283,6 @@
       <link>https://www.anthropic.com/news/claude-corps</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/claude-corps</guid>
       <pubDate>Thu, 11 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>TCS and Anthropic partner to bring Claude to regulated industries</title>
-      <link>https://www.anthropic.com/news/tcs-anthropic-partnership</link>
-      <guid isPermaLink="true">https://www.anthropic.com/news/tcs-anthropic-partnership</guid>
-      <pubDate>Fri, 12 Jun 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Claude Science, an AI workbench for scientists, is now available</title>
@@ -385,13 +361,6 @@
       <link>https://www.anthropic.com/news/accenture-embedded-evaluation</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/accenture-embedded-evaluation</guid>
       <pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Barclays scales Claude to upgrade operations and improve client experience</title>
-      <link>https://www.anthropic.com/news/barclays-scales-claude</link>
-      <description>Barclays, the British universal bank, is expanding its strategic collaboration with Anthropic to integrate secure, enterprise-grade AI systems across its global operations.</description>
-      <guid isPermaLink="true">https://www.anthropic.com/news/barclays-scales-claude</guid>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Anthropic invests $100 million to train 10,000 engineers and tackle the enterprise AI talent gap</title>
@@ -552,6 +521,13 @@
       <description>We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.</description>
       <guid isPermaLink="true">https://www.anthropic.com/news/joint-statement-cryptography</guid>
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Updating the alignment and AI R&amp;D risk assessments from our August Risk Report</title>
+      <link>https://www.anthropic.com/news/risk-report-updates</link>
+      <description>We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.</description>
+      <guid isPermaLink="true">https://www.anthropic.com/news/risk-report-updates</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
