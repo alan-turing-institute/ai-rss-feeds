@@ -7,13 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 16:45:44 +0000</lastBuildDate>
-    <item>
-      <title>Gemini 4 Hydrogen 🚀, self-hosted Claude agents 🔒, Replit agent commerce 🛒</title>
-      <link>https://tldr.tech/ai/2026-11-13</link>
-      <guid isPermaLink="true">https://tldr.tech/ai/2026-11-13</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 11 Dec 2026 16:46:22 +0000</lastBuildDate>
     <item>
       <title>ChatGPT Wallet 💳, Devin Apps 🛠️, always-on agents ⚡</title>
       <link>https://tldr.tech/ai/2026-11-16</link>
@@ -127,6 +121,12 @@
       <link>https://tldr.tech/ai/2026-12-10</link>
       <guid isPermaLink="true">https://tldr.tech/ai/2026-12-10</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>SpaceX Colossus 3 💻, Anthropic R&amp;D accelerates 📈, Gemini Transcribe 1 🎙️</title>
+      <link>https://tldr.tech/ai/2026-12-11</link>
+      <guid isPermaLink="true">https://tldr.tech/ai/2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
