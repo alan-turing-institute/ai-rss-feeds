@@ -7,13 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 16:46:22 +0000</lastBuildDate>
-    <item>
-      <title>ChatGPT Wallet 💳, Devin Apps 🛠️, always-on agents ⚡</title>
-      <link>https://tldr.tech/ai/2026-11-16</link>
-      <guid isPermaLink="true">https://tldr.tech/ai/2026-11-16</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 14 Dec 2026 16:45:26 +0000</lastBuildDate>
     <item>
       <title>Perplexity Research 🧪, NVIDIA Rubin HPC 🖥️, OpenAI safety assessments 👨‍💻</title>
       <link>https://tldr.tech/ai/2026-11-17</link>
@@ -127,6 +121,12 @@
       <link>https://tldr.tech/ai/2026-12-11</link>
       <guid isPermaLink="true">https://tldr.tech/ai/2026-12-11</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>GPT-6.3 Astra 🚀, Inkling 2 Mini base 🧠, abc conjecture 📐</title>
+      <link>https://tldr.tech/ai/2026-12-14</link>
+      <guid isPermaLink="true">https://tldr.tech/ai/2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
