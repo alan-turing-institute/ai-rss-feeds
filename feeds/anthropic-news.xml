@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 19:45:16 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 22:45:25 +0000</lastBuildDate>
     <item>
       <title>Partnering with Scale to bring generative AI to enterprises</title>
       <link>https://www.anthropic.com/news/partnering-with-scale</link>
@@ -15,22 +15,10 @@
       <pubDate>Wed, 26 Apr 2023 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Reflections on our Responsible Scaling Policy</title>
-      <link>https://www.anthropic.com/news/reflections-on-our-responsible-scaling-policy</link>
-      <guid isPermaLink="true">https://www.anthropic.com/news/reflections-on-our-responsible-scaling-policy</guid>
-      <pubDate>Mon, 20 May 2024 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Anthropic partners with Menlo Ventures to launch Anthology Fund</title>
       <link>https://www.anthropic.com/news/anthropic-partners-with-menlo-ventures-to-launch-anthology-fund</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/anthropic-partners-with-menlo-ventures-to-launch-anthology-fund</guid>
       <pubDate>Wed, 17 Jul 2024 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Expanding our model safety bug bounty program</title>
-      <link>https://www.anthropic.com/news/model-safety-bug-bounty</link>
-      <guid isPermaLink="true">https://www.anthropic.com/news/model-safety-bug-bounty</guid>
-      <pubDate>Thu, 08 Aug 2024 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>U.S. elections readiness</title>
@@ -345,13 +333,6 @@
       <pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Expanding the Cyber Verification Program</title>
-      <link>https://www.anthropic.com/news/cyber-verification-program</link>
-      <description>We’re launching a new, expanded version of our Cyber Verification Program, which makes advanced cyber capabilities and reduced blocking classifiers available to qualifying security professionals.</description>
-      <guid isPermaLink="true">https://www.anthropic.com/news/cyber-verification-program</guid>
-      <pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Introducing Claude Haiku 5.5</title>
       <link>https://www.anthropic.com/news/claude-haiku-5-5</link>
       <description>Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.</description>
@@ -503,6 +484,13 @@
       <description>We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.</description>
       <guid isPermaLink="true">https://www.anthropic.com/news/risk-report-updates</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Policy principles for embedding independent evaluators in frontier AI companies</title>
+      <link>https://www.anthropic.com/news/policy-principles-embedded-evaluators</link>
+      <description>Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.</description>
+      <guid isPermaLink="true">https://www.anthropic.com/news/policy-principles-embedded-evaluators</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine</title>
