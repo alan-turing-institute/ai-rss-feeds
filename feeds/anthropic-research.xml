@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 13:46:06 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 07:46:50 +0000</lastBuildDate>
     <item>
       <title>A General Language Assistant as a Laboratory for Alignment</title>
       <link>https://www.anthropic.com/research/a-general-language-assistant-as-a-laboratory-for-alignment</link>
@@ -231,13 +231,6 @@
       <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Working at the frontier shapes expectations for the future</title>
-      <link>https://www.anthropic.com/research/expectations-for-the-future</link>
-      <description>We’re sharing two reports: the first covers how AI is changing employment inside Anthropic, and the second looks at the gap between how the public and Anthropic employees expect AI to affect work and the economy.</description>
-      <guid isPermaLink="true">https://www.anthropic.com/research/expectations-for-the-future</guid>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Designing more efficient quantum circuits with Claude</title>
       <link>https://www.anthropic.com/research/designing-efficient-quantum-circuits</link>
       <guid isPermaLink="true">https://www.anthropic.com/research/designing-efficient-quantum-circuits</guid>
@@ -409,18 +402,18 @@
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Your thoughts on AI, 2026</title>
-      <link>https://www.anthropic.com/research/</link>
-      <description>In October 2026, we interviewed nearly 500,000 people about what they wanted from AI.</description>
-      <guid isPermaLink="true">https://www.anthropic.com/research/</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Understanding the acceleration in AI capabilities</title>
       <link>https://www.anthropic.com/research/acceleration-in-ai-capabilities</link>
       <description>Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does?</description>
       <guid isPermaLink="true">https://www.anthropic.com/research/acceleration-in-ai-capabilities</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Evidence from scaling agents at Anthropic</title>
+      <link>https://www.anthropic.com/research/</link>
+      <description>Agents now outnumber employees at Anthropic—and do longer, more open-ended work in larger teams. We test how much sooner larger teams reach results in AI R&amp;D and science.</description>
+      <guid isPermaLink="true">https://www.anthropic.com/research/</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
