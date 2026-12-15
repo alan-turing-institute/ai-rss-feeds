@@ -7,21 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 22:45:24 +0000</lastBuildDate>
-    <item>
-      <title>Claude Tag is now generally available in Slack</title>
-      <link>https://claude.com/resources/articles/claude-tag-generally-available-in-slack</link>
-      <description>Tag @Claude in Slack like a teammate or have it monitor a channel to triage, investigate, and finish work alongside your team.</description>
-      <guid isPermaLink="true">https://claude.com/resources/articles/claude-tag-generally-available-in-slack</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The political economy of multi-agent governance</title>
-      <link>https://www.anthropic.com/research/multi-agent-governance</link>
-      <description>Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of “multi-human systems.”</description>
-      <guid isPermaLink="true">https://www.anthropic.com/research/multi-agent-governance</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Tue, 15 Dec 2026 19:45:17 +0000</lastBuildDate>
     <item>
       <title>Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)</title>
       <link>https://claude.com/resources/articles/microsoft-purview-sensitivity-labels</link>
@@ -80,6 +66,20 @@
       <link>https://claude.com/resources/articles/auto-model-router</link>
       <guid isPermaLink="true">https://claude.com/resources/articles/auto-model-router</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Bringing Salesforce into Claude</title>
+      <link>https://claude.com/resources/articles/salesforce-in-claude</link>
+      <description>Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.</description>
+      <guid isPermaLink="true">https://claude.com/resources/articles/salesforce-in-claude</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Making Claude Science easier to use and share</title>
+      <link>https://claude.com/resources/articles/claude-science-easier-to-use-and-share</link>
+      <description>Researchers can now use Claude Science alongside their other projects and tools in Claude.</description>
+      <guid isPermaLink="true">https://claude.com/resources/articles/claude-science-easier-to-use-and-share</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

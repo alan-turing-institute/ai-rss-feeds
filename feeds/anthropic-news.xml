@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 01:49:40 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 19:45:16 +0000</lastBuildDate>
     <item>
       <title>Partnering with Scale to bring generative AI to enterprises</title>
       <link>https://www.anthropic.com/news/partnering-with-scale</link>
@@ -267,18 +267,6 @@
       <pubDate>Tue, 02 Jun 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Introducing the Services Track and Partner Hub of the Claude Partner Network</title>
-      <link>https://www.anthropic.com/news/services-track-partner-hub</link>
-      <guid isPermaLink="true">https://www.anthropic.com/news/services-track-partner-hub</guid>
-      <pubDate>Wed, 03 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>DXC will integrate Claude into the systems banks, airlines, and other regulated industries rely on</title>
-      <link>https://www.anthropic.com/news/dxc-anthropic-alliance</link>
-      <guid isPermaLink="true">https://www.anthropic.com/news/dxc-anthropic-alliance</guid>
-      <pubDate>Thu, 11 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Introducing Claude Corps</title>
       <link>https://www.anthropic.com/news/claude-corps</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/claude-corps</guid>
@@ -321,12 +309,6 @@
       <pubDate>Wed, 22 Jul 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Cognizant and Anthropic expand their partnership to bring Claude to enterprise clients</title>
-      <link>https://www.anthropic.com/news/cognizant-anthropic</link>
-      <guid isPermaLink="true">https://www.anthropic.com/news/cognizant-anthropic</guid>
-      <pubDate>Mon, 27 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Investigating three real-world incidents in our cybersecurity evaluations</title>
       <link>https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals</guid>
@@ -361,13 +343,6 @@
       <link>https://www.anthropic.com/news/accenture-embedded-evaluation</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/accenture-embedded-evaluation</guid>
       <pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Anthropic invests $100 million to train 10,000 engineers and tackle the enterprise AI talent gap</title>
-      <link>https://www.anthropic.com/news/claude-frontier-academy</link>
-      <description>Anthropic is investing $100 million in Claude Frontier Academy to train 10,000 Frontier Deployed Engineers by the end of 2027, with cohorts from Accenture, Bain, CBA, Deloitte, McKinsey, Morgan Stanley and Novo Nordisk already underway.</description>
-      <guid isPermaLink="true">https://www.anthropic.com/news/claude-frontier-academy</guid>
-      <pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Expanding the Cyber Verification Program</title>
@@ -528,6 +503,13 @@
       <description>We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.</description>
       <guid isPermaLink="true">https://www.anthropic.com/news/risk-report-updates</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine</title>
+      <link>https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia</link>
+      <description>Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.</description>
+      <guid isPermaLink="true">https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
