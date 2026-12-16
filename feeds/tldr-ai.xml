@@ -7,13 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 16:46:52 +0000</lastBuildDate>
-    <item>
-      <title>GPT-6.2 Astra 🧠, Microsoft’s seven models 🚀, Replit Missions 🤖</title>
-      <link>https://tldr.tech/ai/2026-11-18</link>
-      <guid isPermaLink="true">https://tldr.tech/ai/2026-11-18</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 16 Dec 2026 16:45:19 +0000</lastBuildDate>
     <item>
       <title>Gemini 4 Neon 🚀, Genie 4 worlds 🌍, AI designs chips 🔬</title>
       <link>https://tldr.tech/ai/2026-11-19</link>
@@ -127,6 +121,12 @@
       <link>https://tldr.tech/ai/2026-12-15</link>
       <guid isPermaLink="true">https://tldr.tech/ai/2026-12-15</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Gemini Decision 2 🧠, Lyria 4 🎵, Beal proof 🧮</title>
+      <link>https://tldr.tech/ai/2026-12-16</link>
+      <guid isPermaLink="true">https://tldr.tech/ai/2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
