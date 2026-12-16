@@ -7,12 +7,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 22:45:25 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:45:00 +0000</lastBuildDate>
     <item>
       <title>Partnering with Scale to bring generative AI to enterprises</title>
       <link>https://www.anthropic.com/news/partnering-with-scale</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/partnering-with-scale</guid>
       <pubDate>Wed, 26 Apr 2023 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Charting a path to AI accountability</title>
+      <link>https://www.anthropic.com/news/charting-a-path-to-ai-accountability</link>
+      <guid isPermaLink="true">https://www.anthropic.com/news/charting-a-path-to-ai-accountability</guid>
+      <pubDate>Tue, 13 Jun 2023 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Anthropic partners with Menlo Ventures to launch Anthology Fund</title>
@@ -57,6 +63,12 @@
       <pubDate>Fri, 28 Feb 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Anthropic’s response to Governor Newsom’s AI working group draft report</title>
+      <link>https://www.anthropic.com/news/anthropic-s-response-to-governor-newsom-s-ai-working-group-draft-report</link>
+      <guid isPermaLink="true">https://www.anthropic.com/news/anthropic-s-response-to-governor-newsom-s-ai-working-group-draft-report</guid>
+      <pubDate>Wed, 19 Mar 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Detecting and countering malicious uses of Claude: March 2025</title>
       <link>https://www.anthropic.com/news/detecting-and-countering-malicious-uses-of-claude-march-2025</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/detecting-and-countering-malicious-uses-of-claude-march-2025</guid>
@@ -85,6 +97,12 @@
       <link>https://www.anthropic.com/news/introducing-the-anthropic-economic-futures-program</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/introducing-the-anthropic-economic-futures-program</guid>
       <pubDate>Fri, 27 Jun 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The need for transparency in Frontier AI</title>
+      <link>https://www.anthropic.com/news/the-need-for-transparency-in-frontier-ai</link>
+      <guid isPermaLink="true">https://www.anthropic.com/news/the-need-for-transparency-in-frontier-ai</guid>
+      <pubDate>Mon, 07 Jul 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Claude Opus 4.1</title>
