@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 04:45:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:45:04 +0000</lastBuildDate>
     <item>
       <title>Partnering with Scale to bring generative AI to enterprises</title>
       <link>https://www.anthropic.com/news/partnering-with-scale</link>
@@ -165,22 +165,10 @@
       <pubDate>Wed, 21 Jan 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>The first AI-planned drive on Mars</title>
-      <link>https://www.anthropic.com/news/claude-on-mars</link>
-      <guid isPermaLink="true">https://www.anthropic.com/news/claude-on-mars</guid>
-      <pubDate>Sat, 24 Jan 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Anthropic partners with the UK Government to bring AI assistance to GOV.UK services</title>
       <link>https://www.anthropic.com/news/gov-UK-partnership</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/gov-UK-partnership</guid>
       <pubDate>Tue, 27 Jan 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Anthropic partners with Allen Institute and Howard Hughes Medical Institute to accelerate scientific discovery</title>
-      <link>https://www.anthropic.com/news/anthropic-partners-with-allen-institute-and-howard-hughes-medical-institute</link>
-      <guid isPermaLink="true">https://www.anthropic.com/news/anthropic-partners-with-allen-institute-and-howard-hughes-medical-institute</guid>
-      <pubDate>Mon, 02 Feb 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Chris Liddell appointed to Anthropic’s board of directors</title>
