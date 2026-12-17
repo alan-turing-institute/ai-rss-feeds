@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 16:46:41 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 19:45:09 +0000</lastBuildDate>
     <item>
       <title>Bringing open AI models to the frontier</title>
       <link>https://mistral.ai/news/about-mistral-ai/</link>
@@ -629,6 +629,12 @@
       <description>A physics foundation model from our Forged models family, built for one of engineering's hardest problems.</description>
       <guid isPermaLink="true">https://mistral.ai/news/mistral-crash-dynamics/</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Mistral 5. Nano and Flash</title>
+      <link>https://mistral.ai/news/mistral-5/</link>
+      <guid isPermaLink="true">https://mistral.ai/news/mistral-5/</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

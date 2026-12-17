@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:45:05 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 19:45:06 +0000</lastBuildDate>
     <item>
       <title>A General Language Assistant as a Laboratory for Alignment</title>
       <link>https://www.anthropic.com/research/a-general-language-assistant-as-a-laboratory-for-alignment</link>
@@ -115,12 +115,6 @@
       <link>https://www.anthropic.com/research/zero-days</link>
       <guid isPermaLink="true">https://www.anthropic.com/research/zero-days</guid>
       <pubDate>Thu, 05 Feb 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Measuring AI agent autonomy in practice</title>
-      <link>https://www.anthropic.com/research/measuring-agent-autonomy</link>
-      <guid isPermaLink="true">https://www.anthropic.com/research/measuring-agent-autonomy</guid>
-      <pubDate>Wed, 18 Feb 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Anthropic Education Report: The AI Fluency Index</title>
@@ -273,17 +267,16 @@
       <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>How AI agents shape experts’ judgment calls</title>
+      <link>https://www.anthropic.com/research/agents-judgment-calls</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/agents-judgment-calls</guid>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Early progress on accelerating drug development with Claude</title>
       <link>https://www.anthropic.com/research/early-progress-drug-development</link>
       <description>We're at the start of a major effort to speed up drug development with Claude. Over the past several months, our scientists have engaged in deep research partnerships with six organizations developing new medicines.</description>
       <guid isPermaLink="true">https://www.anthropic.com/research/early-progress-drug-development</guid>
-      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>How AI agents shape experts’ judgment calls</title>
-      <link>https://www.anthropic.com/research/agents-judgment-calls</link>
-      <description>As AI does more of the hands-on work, the hope is that experts still make the judgment calls, meaning the decisions with more than one defensible answer. We tested this with 50 professional analysts who did a statistical analysis with Claude Code. On each key decision, we randomly assigned which of two defensible options the agent would favor. Analysts mostly went with the agent’s side, and few named the agent as a reason afterward.</description>
-      <guid isPermaLink="true">https://www.anthropic.com/research/agents-judgment-calls</guid>
       <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -433,11 +426,11 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Evidence from scaling agents at Anthropic</title>
+      <title>Introducing Claude Conjectures</title>
       <link>https://www.anthropic.com/research/</link>
-      <description>Agents now outnumber employees at Anthropic—and do longer, more open-ended work in larger teams. We test how much sooner larger teams reach results in AI R&amp;D and science.</description>
+      <description>Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.</description>
       <guid isPermaLink="true">https://www.anthropic.com/research/</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

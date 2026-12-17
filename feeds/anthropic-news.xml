@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 22:45:08 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 19:45:07 +0000</lastBuildDate>
     <item>
       <title>Partnering with Scale to bring generative AI to enterprises</title>
       <link>https://www.anthropic.com/news/partnering-with-scale</link>
@@ -33,34 +33,16 @@
       <pubDate>Tue, 08 Oct 2024 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Introducing computer use, a new Claude 3.5 Sonnet, and Claude 3.5 Haiku</title>
-      <link>https://www.anthropic.com/news/3-5-models-and-computer-use</link>
-      <guid isPermaLink="true">https://www.anthropic.com/news/3-5-models-and-computer-use</guid>
-      <pubDate>Tue, 22 Oct 2024 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Anthropic signs MOU with UK Government to explore how AI can transform UK public services</title>
       <link>https://www.anthropic.com/news/mou-uk-government</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/mou-uk-government</guid>
       <pubDate>Fri, 14 Feb 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Claude’s extended thinking</title>
-      <link>https://www.anthropic.com/news/visible-extended-thinking</link>
-      <guid isPermaLink="true">https://www.anthropic.com/news/visible-extended-thinking</guid>
-      <pubDate>Mon, 24 Feb 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Introducing Anthropic's Transparency Hub</title>
       <link>https://www.anthropic.com/news/introducing-anthropic-transparency-hub</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/introducing-anthropic-transparency-hub</guid>
       <pubDate>Thu, 27 Feb 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Anthropic partners with U.S. National Labs for first 1,000 Scientist AI Jam</title>
-      <link>https://www.anthropic.com/news/anthropic-partners-with-u-s-national-labs-for-first-1-000-scientist-ai-jam</link>
-      <guid isPermaLink="true">https://www.anthropic.com/news/anthropic-partners-with-u-s-national-labs-for-first-1-000-scientist-ai-jam</guid>
-      <pubDate>Fri, 28 Feb 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Anthropic’s response to Governor Newsom’s AI working group draft report</title>
@@ -105,12 +87,6 @@
       <pubDate>Mon, 07 Jul 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Claude Opus 4.1</title>
-      <link>https://www.anthropic.com/news/claude-opus-4-1</link>
-      <guid isPermaLink="true">https://www.anthropic.com/news/claude-opus-4-1</guid>
-      <pubDate>Tue, 05 Aug 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Offering expanded Claude access across all three branches of the U.S. government</title>
       <link>https://www.anthropic.com/news/offering-expanded-claude-access-across-all-three-branches-of-government</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/offering-expanded-claude-access-across-all-three-branches-of-government</guid>
@@ -133,12 +109,6 @@
       <link>https://www.anthropic.com/news/enabling-claude-code-to-work-more-autonomously</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/enabling-claude-code-to-work-more-autonomously</guid>
       <pubDate>Mon, 29 Sep 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Introducing Claude Haiku 4.5</title>
-      <link>https://www.anthropic.com/news/claude-haiku-4-5</link>
-      <guid isPermaLink="true">https://www.anthropic.com/news/claude-haiku-4-5</guid>
-      <pubDate>Wed, 15 Oct 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Anthropic officially opens Tokyo office, signs Memorandum of Cooperation with the Japan AI Safety Institute</title>
@@ -193,12 +163,6 @@
       <link>https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks</guid>
       <pubDate>Mon, 23 Feb 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Anthropic acquires Vercept to advance Claude's computer use capabilities</title>
-      <link>https://www.anthropic.com/news/acquires-vercept</link>
-      <guid isPermaLink="true">https://www.anthropic.com/news/acquires-vercept</guid>
-      <pubDate>Wed, 25 Feb 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Anthropic invests $100 million into the Claude Partner Network</title>
@@ -331,13 +295,6 @@
       <link>https://www.anthropic.com/news/accenture-embedded-evaluation</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/accenture-embedded-evaluation</guid>
       <pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Building on our commitment to American scientific discovery</title>
-      <link>https://www.anthropic.com/news/genesis-mission-commitment</link>
-      <description>Anthropic is committing $150 million over three years to the Genesis Mission, a federal initiative to accelerate scientific and technological discovery through AI.</description>
-      <guid isPermaLink="true">https://www.anthropic.com/news/genesis-mission-commitment</guid>
-      <pubDate>Thu, 08 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>2026 Usage Policy update</title>

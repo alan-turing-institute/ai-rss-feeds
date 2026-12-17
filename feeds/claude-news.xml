@@ -7,40 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 22:45:05 +0000</lastBuildDate>
-    <item>
-      <title>Giving defenders the advantage in the AI transition</title>
-      <link>https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition</link>
-      <description>Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.</description>
-      <guid isPermaLink="true">https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Make your own phone widgets with Claude</title>
-      <link>https://claude.com/resources/articles/make-widgets</link>
-      <description>You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started.</description>
-      <guid isPermaLink="true">https://claude.com/resources/articles/make-widgets</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Don't let infrastructure slow down your agent build</title>
-      <link>https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build</link>
-      <description>Enterprise agent projects are rarely delayed because the agent is too hard to build. More often, they are blocked on data, access, and infrastructure.</description>
-      <guid isPermaLink="true">https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Introducing the reseller program for the Claude Partner Network</title>
-      <link>https://claude.com/resources/articles/introducing-reseller-program</link>
-      <guid isPermaLink="true">https://claude.com/resources/articles/introducing-reseller-program</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Introducing a model router for Claude Enterprise</title>
-      <link>https://claude.com/resources/articles/auto-model-router</link>
-      <guid isPermaLink="true">https://claude.com/resources/articles/auto-model-router</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 17 Dec 2026 19:45:05 +0000</lastBuildDate>
     <item>
       <title>Bringing Salesforce into Claude</title>
       <link>https://claude.com/resources/articles/salesforce-in-claude</link>
@@ -83,10 +50,38 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>JPMorganChase expands Claude Code to more employees across the firm</title>
-      <link>https://claude.com/resources/articles/jpmorganchase-expands-claude-code</link>
-      <guid isPermaLink="true">https://claude.com/resources/articles/jpmorganchase-expands-claude-code</guid>
-      <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
+      <title>The path to an AI-native SDLC: where and how to start</title>
+      <link>https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start</link>
+      <description>The prerequisites and three steps for getting started: agree on targets, find your biggest bottleneck, and fix it with one team.</description>
+      <guid isPermaLink="true">https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Talk instead of type with Claude in more apps and languages</title>
+      <link>https://claude.com/resources/articles/talk-instead-of-type</link>
+      <description>Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.</description>
+      <guid isPermaLink="true">https://claude.com/resources/articles/talk-instead-of-type</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How T-Mobile uses Claude to reimagine the customer experience</title>
+      <link>https://claude.com/resources/articles/how-t-mobile-uses-claude</link>
+      <description>From launching new wireless experiences to tackling complex engineering challenges in minutes, T-Mobile is using Claude to improve how it builds technology and delivers better customer experiences.</description>
+      <guid isPermaLink="true">https://claude.com/resources/articles/how-t-mobile-uses-claude</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers</title>
+      <link>https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How to evaluate new models: four best practices from six teams</title>
+      <link>https://claude.com/resources/articles/how-teams-evaluate-new-models</link>
+      <description>Optiver, Rogo, Deloitte, Walleye Capital, Factory, and Box on building evals from real work and finding the right balance between quality and cost.</description>
+      <guid isPermaLink="true">https://claude.com/resources/articles/how-teams-evaluate-new-models</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>J.Crew brings its signature approach to styling to life with Claude</title>
@@ -114,6 +109,13 @@
       <description>Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.</description>
       <guid isPermaLink="true">https://claude.com/resources/articles/salesforce-in-claude</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How T-Mobile uses Claude to reimagine the customer experience</title>
+      <link>https://claude.com/resources/articles/how-t-mobile-uses-claude</link>
+      <description>From launching new wireless experiences to tackling complex engineering challenges in minutes, T-Mobile is using Claude to improve how it builds technology and delivers better customer experiences.</description>
+      <guid isPermaLink="true">https://claude.com/resources/articles/how-t-mobile-uses-claude</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Building strong safety evaluations</title>
@@ -186,20 +188,6 @@
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Our PRs doubled every 45 days. Here's how code review kept up.</title>
-      <link>https://claude.dev/blog/our-prs-doubled-every-45-days/</link>
-      <description>How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes.</description>
-      <guid isPermaLink="true">https://claude.dev/blog/our-prs-doubled-every-45-days/</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Giving defenders the advantage in the AI transition</title>
-      <link>https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition</link>
-      <description>Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.</description>
-      <guid isPermaLink="true">https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Don't let infrastructure slow down your agent build</title>
       <link>https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build</link>
       <description>Enterprise agent projects are rarely delayed because the agent is too hard to build. More often, they are blocked on data, access, and infrastructure.</description>
@@ -221,17 +209,18 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Introducing a model router for Claude Enterprise</title>
-      <link>https://claude.com/resources/articles/auto-model-router</link>
-      <guid isPermaLink="true">https://claude.com/resources/articles/auto-model-router</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <title>The path to an AI-native SDLC: where and how to start</title>
+      <link>https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start</link>
+      <description>The prerequisites and three steps for getting started: agree on targets, find your biggest bottleneck, and fix it with one team.</description>
+      <guid isPermaLink="true">https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Bringing Salesforce into Claude</title>
-      <link>https://claude.com/resources/articles/salesforce-in-claude</link>
-      <description>Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.</description>
-      <guid isPermaLink="true">https://claude.com/resources/articles/salesforce-in-claude</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <title>How to evaluate new models: four best practices from six teams</title>
+      <link>https://claude.com/resources/articles/how-teams-evaluate-new-models</link>
+      <description>Optiver, Rogo, Deloitte, Walleye Capital, Factory, and Box on building evals from real work and finding the right balance between quality and cost.</description>
+      <guid isPermaLink="true">https://claude.com/resources/articles/how-teams-evaluate-new-models</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Making Claude Science easier to use and share</title>
@@ -252,6 +241,19 @@
       <description>Developers can now add Claude as a sign in option for their plugin. Available today in beta.</description>
       <guid isPermaLink="true">https://claude.com/resources/articles/connect-plugins-with-claude-account</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Talk instead of type with Claude in more apps and languages</title>
+      <link>https://claude.com/resources/articles/talk-instead-of-type</link>
+      <description>Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.</description>
+      <guid isPermaLink="true">https://claude.com/resources/articles/talk-instead-of-type</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers</title>
+      <link>https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
