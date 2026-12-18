@@ -7,13 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 16:45:17 +0000</lastBuildDate>
-    <item>
-      <title>Gemini tool retrieval 🔧, Stripe evals methods 👨‍💻, agent swarms 🐝</title>
-      <link>https://tldr.tech/ai/2026-11-20</link>
-      <guid isPermaLink="true">https://tldr.tech/ai/2026-11-20</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 18 Dec 2026 16:45:14 +0000</lastBuildDate>
     <item>
       <title>OpenAI publishes progress 🧠, Inkling 2 Mini 💧, Riemann proof 📐</title>
       <link>https://tldr.tech/ai/2026-11-23</link>
@@ -127,6 +121,12 @@
       <link>https://tldr.tech/ai/2026-12-17</link>
       <guid isPermaLink="true">https://tldr.tech/ai/2026-12-17</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Mistral 5 🚀, Inkling Interaction 👀, Perplexity for Engineering 🧑‍💻</title>
+      <link>https://tldr.tech/ai/2026-12-18</link>
+      <guid isPermaLink="true">https://tldr.tech/ai/2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
