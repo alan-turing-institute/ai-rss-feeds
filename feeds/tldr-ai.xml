@@ -7,13 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 16:45:14 +0000</lastBuildDate>
-    <item>
-      <title>OpenAI publishes progress 🧠, Inkling 2 Mini 💧, Riemann proof 📐</title>
-      <link>https://tldr.tech/ai/2026-11-23</link>
-      <guid isPermaLink="true">https://tldr.tech/ai/2026-11-23</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 21 Dec 2026 16:45:17 +0000</lastBuildDate>
     <item>
       <title>GLM-5.4 loops 🔁, Claude Ship 🚢, OpenAI secures Linux 🔒</title>
       <link>https://tldr.tech/ai/2026-11-24</link>
@@ -127,6 +121,12 @@
       <link>https://tldr.tech/ai/2026-12-18</link>
       <guid isPermaLink="true">https://tldr.tech/ai/2026-12-18</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Gemini Helium ⚡, Muse Glimmer 1.5 💻, GPT-Live-1.2 🎥</title>
+      <link>https://tldr.tech/ai/2026-12-21</link>
+      <guid isPermaLink="true">https://tldr.tech/ai/2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
