@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 10:45:10 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 19:45:47 +0000</lastBuildDate>
     <item>
       <title>A General Language Assistant as a Laboratory for Alignment</title>
       <link>https://www.anthropic.com/research/a-general-language-assistant-as-a-laboratory-for-alignment</link>
@@ -255,22 +255,10 @@
       <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Using Claude to reduce the attack surface of code</title>
-      <link>https://www.anthropic.com/research/attack-surface-reduction</link>
-      <guid isPermaLink="true">https://www.anthropic.com/research/attack-surface-reduction</guid>
-      <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>How Claude designed protein binders against scorpion neurotoxins</title>
       <link>https://www.anthropic.com/research/claude-scorpion-toxin-binder-design</link>
       <guid isPermaLink="true">https://www.anthropic.com/research/claude-scorpion-toxin-binder-design</guid>
       <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>LLMs are making formal software verification feasible at a much larger scale</title>
-      <link>https://www.anthropic.com/research/formal-verification</link>
-      <guid isPermaLink="true">https://www.anthropic.com/research/formal-verification</guid>
-      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>How AI agents shape experts’ judgment calls</title>
@@ -281,7 +269,6 @@
     <item>
       <title>Progress on provable inference for large language models</title>
       <link>https://www.anthropic.com/research/provable-inference</link>
-      <description>We have made progress on a type of cryptographic proof known as a “zkSNARK.” In this post, we share some of that progress, primarily through a system we call FlashProve.</description>
       <guid isPermaLink="true">https://www.anthropic.com/research/provable-inference</guid>
       <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -437,6 +424,13 @@
       <description>Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.</description>
       <guid isPermaLink="true">https://www.anthropic.com/research/</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Sharing our current approach to aligning Claude</title>
+      <link>https://www.anthropic.com/research/aligning-claude</link>
+      <description>We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.</description>
+      <guid isPermaLink="true">https://www.anthropic.com/research/aligning-claude</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
