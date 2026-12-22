@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 22:45:22 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 01:45:17 +0000</lastBuildDate>
     <item>
       <title>A General Language Assistant as a Laboratory for Alignment</title>
       <link>https://www.anthropic.com/research/a-general-language-assistant-as-a-laboratory-for-alignment</link>
@@ -91,12 +91,6 @@
       <link>https://www.anthropic.com/research/anthropic-interviewer</link>
       <guid isPermaLink="true">https://www.anthropic.com/research/anthropic-interviewer</guid>
       <pubDate>Thu, 04 Dec 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>How scientists are using Claude to accelerate research and discovery</title>
-      <link>https://www.anthropic.com/research/accelerating-scientific-research</link>
-      <guid isPermaLink="true">https://www.anthropic.com/research/accelerating-scientific-research</guid>
-      <pubDate>Thu, 15 Jan 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Anthropic Economic Index report: Economic primitives</title>
@@ -279,12 +273,6 @@
       <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>How Claude designed protein binders against scorpion neurotoxins</title>
-      <link>https://www.anthropic.com/research/claude-scorpion-toxin-binder-design</link>
-      <guid isPermaLink="true">https://www.anthropic.com/research/claude-scorpion-toxin-binder-design</guid>
-      <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>How AI agents shape experts’ judgment calls</title>
       <link>https://www.anthropic.com/research/agents-judgment-calls</link>
       <guid isPermaLink="true">https://www.anthropic.com/research/agents-judgment-calls</guid>
@@ -299,7 +287,6 @@
     <item>
       <title>Investigating vault particles with Claude</title>
       <link>https://www.anthropic.com/research/investigating-vault-particles-with-claude</link>
-      <description>We’re sharing another finding from Anthropic’s biology research lab: the first 3D structure of a vault particle found in prokaryotic cells. Here, we describe how Claude helped at each step of this research.</description>
       <guid isPermaLink="true">https://www.anthropic.com/research/investigating-vault-particles-with-claude</guid>
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -448,6 +435,13 @@
       <description>Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.</description>
       <guid isPermaLink="true">https://www.anthropic.com/research/</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How AI is changing AI research</title>
+      <link>https://www.anthropic.com/research/ai-changing-ai-research</link>
+      <description>We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated.</description>
+      <guid isPermaLink="true">https://www.anthropic.com/research/ai-changing-ai-research</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Sharing our current approach to aligning Claude</title>

@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 22:45:23 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 01:45:16 +0000</lastBuildDate>
     <item>
       <title>Partnering with Scale to bring generative AI to enterprises</title>
       <link>https://www.anthropic.com/news/partnering-with-scale</link>
@@ -49,12 +49,6 @@
       <link>https://www.anthropic.com/news/announcing-our-updated-responsible-scaling-policy</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/announcing-our-updated-responsible-scaling-policy</guid>
       <pubDate>Tue, 15 Oct 2024 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Anthropic signs MOU with UK Government to explore how AI can transform UK public services</title>
-      <link>https://www.anthropic.com/news/mou-uk-government</link>
-      <guid isPermaLink="true">https://www.anthropic.com/news/mou-uk-government</guid>
-      <pubDate>Fri, 14 Feb 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Introducing Anthropic's Transparency Hub</title>
@@ -141,18 +135,6 @@
       <pubDate>Mon, 29 Sep 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Anthropic officially opens Tokyo office, signs Memorandum of Cooperation with the Japan AI Safety Institute</title>
-      <link>https://www.anthropic.com/news/opening-our-tokyo-office</link>
-      <guid isPermaLink="true">https://www.anthropic.com/news/opening-our-tokyo-office</guid>
-      <pubDate>Wed, 29 Oct 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Anthropic and Iceland announce one of the world’s first national AI education pilots</title>
-      <link>https://www.anthropic.com/news/anthropic-and-iceland-announce-one-of-the-world-s-first-national-ai-education-pilots</link>
-      <guid isPermaLink="true">https://www.anthropic.com/news/anthropic-and-iceland-announce-one-of-the-world-s-first-national-ai-education-pilots</guid>
-      <pubDate>Tue, 04 Nov 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Donating the Model Context Protocol and establishing the Agentic AI Foundation</title>
       <link>https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation</guid>
@@ -169,12 +151,6 @@
       <link>https://www.anthropic.com/news/claude-new-constitution</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/claude-new-constitution</guid>
       <pubDate>Thu, 22 Jan 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Anthropic partners with the UK Government to bring AI assistance to GOV.UK services</title>
-      <link>https://www.anthropic.com/news/gov-UK-partnership</link>
-      <guid isPermaLink="true">https://www.anthropic.com/news/gov-UK-partnership</guid>
-      <pubDate>Tue, 27 Jan 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Chris Liddell appointed to Anthropic’s board of directors</title>
@@ -339,13 +315,6 @@
       <pubDate>Mon, 12 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Anthropic opens Singapore office and signs MOU with the Government of Singapore</title>
-      <link>https://www.anthropic.com/news/singapore-office-opening</link>
-      <description>Anthropic has opened an office in Singapore and signed an MOU with the country’s government to advance safe, responsible AI adoption.</description>
-      <guid isPermaLink="true">https://www.anthropic.com/news/singapore-office-opening</guid>
-      <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Preparing for the 2026 US midterms</title>
       <link>https://www.anthropic.com/news/2026-us-midterms</link>
       <description>Earlier this year, we shared an update on our election safeguards. Here, we outline how we’ve continued to strengthen these safeguards ahead of this year’s US midterms.</description>
@@ -496,6 +465,13 @@
       <link>https://www.anthropic.com/news/updating-claudes-constitution</link>
       <description>We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.</description>
       <guid isPermaLink="true">https://www.anthropic.com/news/updating-claudes-constitution</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Piloting a speed limit on AI self-improvement</title>
+      <link>https://www.anthropic.com/news/piloting-a-speed-limit</link>
+      <description>What we learned from holding a new frontier model back from capabilities research for 14 days.</description>
+      <guid isPermaLink="true">https://www.anthropic.com/news/piloting-a-speed-limit</guid>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
