@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 01:45:16 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 04:45:24 +0000</lastBuildDate>
     <item>
       <title>Partnering with Scale to bring generative AI to enterprises</title>
       <link>https://www.anthropic.com/news/partnering-with-scale</link>
@@ -127,6 +127,12 @@
       <link>https://www.anthropic.com/news/detecting-countering-misuse-aug-2025</link>
       <guid isPermaLink="true">https://www.anthropic.com/news/detecting-countering-misuse-aug-2025</guid>
       <pubDate>Wed, 27 Aug 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Anthropic is endorsing SB 53</title>
+      <link>https://www.anthropic.com/news/anthropic-is-endorsing-sb-53</link>
+      <guid isPermaLink="true">https://www.anthropic.com/news/anthropic-is-endorsing-sb-53</guid>
+      <pubDate>Mon, 08 Sep 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Enabling Claude Code to work more autonomously</title>
