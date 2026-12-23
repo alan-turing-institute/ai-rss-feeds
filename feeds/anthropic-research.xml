@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 22:45:22 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 22:45:07 +0000</lastBuildDate>
     <item>
       <title>A General Language Assistant as a Laboratory for Alignment</title>
       <link>https://www.anthropic.com/research/a-general-language-assistant-as-a-laboratory-for-alignment</link>
@@ -49,12 +49,6 @@
       <link>https://www.anthropic.com/research/impact-software-development</link>
       <guid isPermaLink="true">https://www.anthropic.com/research/impact-software-development</guid>
       <pubDate>Mon, 28 Apr 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Effective context engineering for AI agents</title>
-      <link>https://www.anthropic.com/research/effective-context-engineering-for-ai-agents</link>
-      <guid isPermaLink="true">https://www.anthropic.com/research/effective-context-engineering-for-ai-agents</guid>
-      <pubDate>Mon, 29 Sep 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Beyond permission prompts: making Claude Code more secure and autonomous</title>
@@ -105,12 +99,6 @@
       <pubDate>Wed, 28 Jan 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Building a C compiler with a team of parallel Claudes</title>
-      <link>https://www.anthropic.com/research/building-c-compiler</link>
-      <guid isPermaLink="true">https://www.anthropic.com/research/building-c-compiler</guid>
-      <pubDate>Thu, 05 Feb 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Evaluating and mitigating the growing risk of LLM-discovered 0-days</title>
       <link>https://www.anthropic.com/research/zero-days</link>
       <guid isPermaLink="true">https://www.anthropic.com/research/zero-days</guid>
@@ -139,12 +127,6 @@
       <link>https://www.anthropic.com/research/introducing-anthropic-science</link>
       <guid isPermaLink="true">https://www.anthropic.com/research/introducing-anthropic-science</guid>
       <pubDate>Mon, 23 Mar 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Harness design for long-running application development</title>
-      <link>https://www.anthropic.com/research/harness-design-long-running-apps</link>
-      <guid isPermaLink="true">https://www.anthropic.com/research/harness-design-long-running-apps</guid>
-      <pubDate>Tue, 24 Mar 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>How we built Claude Code auto mode: a safer way to skip permissions</title>
@@ -309,13 +291,6 @@
       <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>The components of agent memory</title>
-      <link>https://www.anthropic.com/research/components-of-agent-memory</link>
-      <description>For Claude to learn from experience, it has to decide what’s worth remembering before it knows what’s next. Here’s how “dreaming” helps it organize memory and correct mistakes.</description>
-      <guid isPermaLink="true">https://www.anthropic.com/research/components-of-agent-memory</guid>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Teaching AI to build scientific models</title>
       <link>https://www.anthropic.com/research/teaching-ai-to-build-scientific-models</link>
       <description>In this guest post, Jakob Macke, Daniel Gedon, and Stefan Wahl discuss how AI is starting to change the scientific modeling process, from construction to interpretation.</description>
@@ -473,6 +448,13 @@
       <description>In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the Cal Axion LC (CAL) experiment.</description>
       <guid isPermaLink="true">https://www.anthropic.com/research/will-claude-discover-dark-matter</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Tools for building a golden library for all of mathematics</title>
+      <link>https://www.anthropic.com/research/tools-for-a-golden-library</link>
+      <description>Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.</description>
+      <guid isPermaLink="true">https://www.anthropic.com/research/tools-for-a-golden-library</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
