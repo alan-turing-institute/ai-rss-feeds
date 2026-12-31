@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 01:49:17 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 22:44:58 +0000</lastBuildDate>
     <item>
       <title>Announcing Grok</title>
       <link>https://spacexsi.com/news/grok</link>
@@ -266,6 +266,13 @@
       <description>Our official program for companies building products, solutions, and services with Grok for our joint prospects and customers.</description>
       <guid isPermaLink="true">https://spacexsi.com/news/partnernetworkannouncement</guid>
       <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Introducing Grok 5</title>
+      <link>https://spacexsi.com/news/grok-5</link>
+      <description>Our new frontier model for coding and knowledge work.</description>
+      <guid isPermaLink="true">https://spacexsi.com/news/grok-5</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
